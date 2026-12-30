@@ -1,0 +1,19 @@
+{
+  "run_id": "",
+  "status": "INTAKE",
+  "plan_approval": "human",
+  "base": "main",
+  "branch": "",
+  "pr": null,
+  "plan_sha": null,
+  "pending_approval": null,
+  "tasks": {},
+  "fix_tasks": [],
+  "plan_changes": {},
+  "rounds": { "plan_approval": 0, "verify": 0, "qa": 0 },
+  "last_failure": {},
+  "blocked": null,
+  "limits": { "agent_launches": 40 },
+  "started_at": "",
+  "updated_at": ""
+}
